@@ -1,0 +1,6 @@
+{
+  "install": "corepack enable && corepack prepare && pnpm install --frozen-lockfile",
+  "terminals": [
+    { "name": "watch", "command": "pnpm dev" }
+  ]
+}
